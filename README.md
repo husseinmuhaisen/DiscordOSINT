@@ -63,7 +63,7 @@ Discord functions on a central client-server structure. This proprietary service
 21. [Nickname finder](https://whatsmyname.app/)
 22. [Face finder](https://facecheck.id/)
 23. [Username search](https://instantusername.com/#/)
-24. [Username search #2](https://usersearch.org/)
+24. [Username search #2](https://usersearch.com/)
 25. [Discord Log bot](https://quark.bot/)
 
 ## 🪲🪲 Discord Exploits/Pentesting 🪲🪲
